@@ -1,0 +1,25 @@
+# Chaves privadas e credenciais
+*.key
+*.pem
+*.env
+rndc.key
+
+# Arquivos temporários
+*.bak
+*.log
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Dependências
+node_modules/
+venv/
+.venv/
+
+# Credenciais Nginx
+.htpasswd
+
+# Capturas de rede
+*.pcap
+*.pcapng

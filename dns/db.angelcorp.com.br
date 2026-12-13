@@ -1,0 +1,34 @@
+$TTL 3600
+$ORIGIN angelcorp.com.br.
+@   IN  SOA dns.angelcorp.com.br. admin.angelcorp.com.br. (
+        2026110209 ; serial
+        3600       ; refresh
+        900        ; retry
+        604800     ; expire
+        3600 )     ; negative TTL
+
+@   IN  NS  dns.angelcorp.com.br.
+@   IN  MX  10 smtp.angelcorp.com.br.
+@         IN TXT "v=spf1 mx -all"
+
+dns       IN A    172.30.0.10
+          IN AAAA 2001:db8:30::10
+www       IN A      172.30.0.20
+          IN AAAA 2001:db8:30::20
+smtp      IN A    172.30.0.25
+          IN AAAA 2001:db8:30::25
+imap      IN A    172.30.0.26
+          IN AAAA 2001:db8:30::26
+srvintra1 IN A    172.30.0.20
+          IN AAAA 2001:db8:30::20
+srvintra2 IN A    172.30.0.20
+          IN AAAA 2001:db8:30::20
+portal    IN CNAME www.angelcorp.com.br.
+mail      IN CNAME smtp.angelcorp.com.br.
+
+; ---------- Servidores de arquivos ----------
+ftp     IN A 172.30.0.30
+        IN AAAA 2001:db8:30::30
+sftp    IN A 172.30.0.31
+        IN AAAA 2001:db8:30::31
+
